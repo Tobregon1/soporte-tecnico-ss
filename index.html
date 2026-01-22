@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Constancia de Soporte Técnico</title>
+    <meta name="description" content="Formulario digital para la generación de constancias de soporte técnico.">
+    <link rel="stylesheet" href="main.css?v=1.5">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="logo-icon.png">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo-container">
+            <img src="logo-full.png" alt="Soluciones & Servicios Logo" class="main-logo">
+        </div>
+        <h1>Constancia de Soporte Técnico</h1>
+    </header>
+
+    <main>
+        <div class="form-container">
+            <form id="supportForm">
+
+                <div class="row">
+                    <div class="form-group">
+                        <label for="entidad">Entidad</label>
+                        <input type="text" id="entidad" name="Entidad" placeholder="Ej: Municipalidad de..." required>
+                    </div>
+                    <div class="form-group">
+                        <label for="fecha">Fecha de Intervención</label>
+                        <input type="date" id="fecha" name="Fecha" required>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="form-group">
+                        <label for="tecnico">Técnico Responsable</label>
+                        <input type="text" id="tecnico" name="Técnico" placeholder="Nombre completo" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="tipo_soporte">Tipo de Soporte</label>
+                        <select id="tipo_soporte" name="Tipo de Soporte" required>
+                            <option value="">Seleccione una opción</option>
+                            <option value="Preventivo">Mantenimiento Preventivo</option>
+                            <option value="Correctivo">Mantenimiento Correctivo</option>
+                            <option value="Instalacion">Instalación de Software/Hardware</option>
+                            <option value="Redes">Soporte de Red</option>
+                            <option value="Otro">Otro</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="descripcion">Descripción del Trabajo Realizado</label>
+                    <textarea id="descripcion" name="Descripción" placeholder="Detalle las tareas realizadas..."
+                        required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="observaciones">Observaciones / Pendientes</label>
+                    <textarea id="observaciones" name="Observaciones"
+                        placeholder="Cualquier aclaración adicional o tareas pendientes..."></textarea>
+                </div>
+
+                <div class="row">
+                    <div class="form-group">
+                        <label for="archivo_adjunto">Adjuntar Archivo (Opcional)</label>
+                        <input type="file" id="archivo_adjunto" name="attachment">
+                    </div>
+                    <div class="form-group">
+                        <label for="email_destino">Correo de Destino</label>
+                        <input type="email" id="email_destino" name="email_destino" placeholder="ejemplo@correo.com"
+                            required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="responsable_entidad">Recibido por (Nombre y Cargo)</label>
+                    <input type="text" id="responsable_entidad" name="Responsable Entidad"
+                        placeholder="Responsable de la oficina/área" required>
+                </div>
+
+                <button type="submit" id="submitBtn">
+                    <span>Enviar</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="22" y1="2" x2="11" y2="13"></line>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                </button>
+            </form>
+        </div>
+
+        <p class="footer-note">El formulario se enviará directamente al correo de destino especificado.</p>
+    </main>
+
+    <script src="script.js?v=1.3"></script>
+</body>
+
+</html>
